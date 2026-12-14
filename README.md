@@ -6,6 +6,7 @@ Flutter web login app ([web_login/](web_login/)) tested end-to-end with Playwrig
 - Strong password: at least 8 characters with upper, lower, number and special character
 - Login calls `POST /api/login`, which is mocked in tests
 - Widgets use `Semantics(identifier: ...)` so Playwright can use `getByTestId(...)`
+  * https://docs.flutter.dev/ui/accessibility/web-accessibility
 
 ## Prerequisites
 
